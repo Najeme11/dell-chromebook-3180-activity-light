@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a3042"/><stop offset="1" stop-color="#151925"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d4d7dc"/><stop offset="1" stop-color="#9ea3ab"/>
+    </linearGradient>
+    <linearGradient id="rb" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff3b30"/>
+      <stop offset="0.17" stop-color="#ffd60a"/>
+      <stop offset="0.34" stop-color="#34c759"/>
+      <stop offset="0.5" stop-color="#00e5ff"/>
+      <stop offset="0.67" stop-color="#0a84ff"/>
+      <stop offset="0.84" stop-color="#ff2dff"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-300%" width="200%" height="700%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <radialGradient id="halo" cx="0.72" cy="0.3" r="0.6">
+      <stop offset="0" stop-color="#8fb4ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#8fb4ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+  <rect width="256" height="256" rx="56" fill="url(#halo)"/>
+  <!-- laptop lid, seen from the back -->
+  <rect x="34" y="62" width="188" height="132" rx="16" fill="url(#lid)"/>
+  <rect x="34" y="62" width="188" height="132" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/>
+  <!-- base edge -->
+  <path d="M18 204 H238 a0 0 0 0 1 0 0 v4 a12 12 0 0 1 -12 12 H30 a12 12 0 0 1 -12 -12 z" fill="#7d828b"/>
+  <!-- light bar glow + bar -->
+  <rect x="118" y="86" width="88" height="18" rx="9" fill="url(#rb)" filter="url(#glow)" opacity="0.95"/>
+  <rect x="118" y="86" width="88" height="18" rx="9" fill="url(#rb)"/>
+  <rect x="124" y="89" width="76" height="4" rx="2" fill="#fff" opacity="0.45"/>
+</svg>
