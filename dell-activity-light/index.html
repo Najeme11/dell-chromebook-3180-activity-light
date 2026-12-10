@@ -1,0 +1,972 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dell Activity Light</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+  /* ---------- Theme variables (bright is the default; JS fills the accent/glass/desktop ones) ---------- */
+  :root {
+    color-scheme: light;
+    --accent: #3c9cdc; --glow: rgba(60,160,230,.55);
+    --hov1: #eaf6fd; --hov2: #d9f0fc; --hov3: #bee6fd; --hov4: #a7d9f5;
+    --con1: #e6f4fc; --con2: #cde9f9; --con3: #a9d8f2; --con4: #8fcaec;
+    --win-bg: rgba(170,210,245,.55);
+    --desk: linear-gradient(160deg, #3a8fd6 0%, #1e5fae 45%, #0e3a7a 100%);
+    --legend: #1e395b;
+    --text: #1b1b1b; --label: #333; --dis: #6d6d6d;
+    --panel: #f0f0f0; --g1: #fff; --g2: #f6f8fa; --gborder: #d5dfe5;
+    --b1: #f2f2f2; --b2: #ebebeb; --b3: #dddddd; --b4: #cfcfcf; --bborder: #707070; --btext: #111; --inset: rgba(255,255,255,.85);
+    --field1: #fff; --field2: #f3f3f3; --fborder: #8e8f8f;
+    --sbar1: #f6f6f6; --sbar2: #e3e8ee; --sbarb: #b9c3cd;
+    --title: #000; --titleglow: #fff; --winborder: rgba(0,0,0,.55);
+  }
+  html[data-appearance="dark"] {
+    color-scheme: dark;
+    --text: #e9ecef; --label: #cfd4da; --dis: #8a9099;
+    --panel: #23272d; --g1: #2d323a; --g2: #292d34; --gborder: #14171b;
+    --b1: #4b5159; --b2: #40454c; --b3: #32363c; --b4: #2a2d33; --bborder: #0d0f12; --btext: #f1f3f5; --inset: rgba(255,255,255,.12);
+    --field1: #1d2025; --field2: #23272d; --fborder: #0d0f12;
+    --sbar1: #30343b; --sbar2: #25282e; --sbarb: #0d0f12;
+    --title: #fff; --titleglow: #000; --winborder: rgba(0,0,0,.85);
+  }
+
+  * { box-sizing: border-box; }
+  html { min-height: 100%; }
+  body {
+    margin: 0; padding: 2rem 1rem 3rem; min-height: 100vh;
+    font-family: "Segoe UI", "Selawik", Tahoma, system-ui, sans-serif; font-size: 14px; color: var(--text);
+    background:
+      radial-gradient(ellipse 60% 40% at 25% 20%, rgba(255,255,255,.35), transparent 60%),
+      radial-gradient(ellipse 50% 50% at 80% 75%, rgba(140,230,255,.28), transparent 65%),
+      var(--desk);
+    background-attachment: fixed;
+  }
+
+  /* ---------- Aero glass window ---------- */
+  .win {
+    max-width: 520px; margin: 0 auto; position: relative;
+    border-radius: 9px 9px 4px 4px;
+    background: var(--win-bg);
+    -webkit-backdrop-filter: blur(14px) saturate(1.4); backdrop-filter: blur(14px) saturate(1.4);
+    border: 1px solid var(--winborder);
+    box-shadow: 0 0 0 1px rgba(255,255,255,.45) inset, 0 12px 34px rgba(0,10,40,.6);
+    padding: 0 7px 7px; overflow: hidden;
+  }
+  .win::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(115deg, rgba(255,255,255,.34) 0%, rgba(255,255,255,.10) 28%, transparent 29%, transparent 55%, rgba(255,255,255,.08) 56%, transparent 75%);
+  }
+  .titlebar { position: relative; display: flex; align-items: center; gap: 8px; height: 30px; padding: 0 0 0 4px; }
+  .titlebar .appico { width: 16px; height: 16px; flex: none; }
+  .titlebar .title {
+    flex: 1; font-size: 12.5px; color: var(--title);
+    text-shadow: 0 0 6px var(--titleglow), 0 0 10px var(--titleglow), 0 0 3px var(--titleglow);
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .wbtns { display: flex; align-self: flex-start; margin-top: -1px; }
+  .wbtn {
+    width: 28px; height: 19px; border: 1px solid rgba(0,0,0,.55); border-top: 0; padding: 0; border-radius: 0;
+    background: linear-gradient(#e9f1fa 0%, #cfdff0 48%, #aac4e0 52%, #c4d9ee 100%);
+    box-shadow: 0 0 0 1px rgba(255,255,255,.6) inset; position: relative; cursor: default;
+  }
+  .wbtn:first-child { border-bottom-left-radius: 5px; }
+  .wbtn + .wbtn { border-left: 0; }
+  .wbtn.close { width: 46px; border-bottom-right-radius: 5px; background: linear-gradient(#f0b3a6 0%, #e07a64 48%, #c8381f 52%, #e0745a 100%); }
+  .wbtn svg { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); }
+  .wbtn:hover { filter: none; box-shadow: 0 0 0 1px rgba(255,255,255,.6) inset; border-color: rgba(0,0,0,.55); }
+
+  .client {
+    position: relative; background: var(--panel); border: 1px solid var(--winborder);
+    box-shadow: 0 0 0 1px var(--inset) inset; padding: 14px;
+  }
+
+  /* ---------- Group boxes ---------- */
+  .group { margin-top: 12px; padding: 10px 10px 12px; border: 1px solid var(--gborder); border-radius: 4px; background: linear-gradient(var(--g1), var(--g2)); }
+  .group > * + * { margin-top: 8px; }
+  .legend { font-size: 12px; color: var(--legend); font-weight: 600; margin: 0; }
+  summary.legend { cursor: pointer; }
+  details.group:not([open]) > summary { margin-bottom: 0; }
+  .row { display: flex; gap: 7px; align-items: flex-end; }
+  .row > * { flex: 1 1 0; min-width: 0; }
+  .row label { display: flex; flex-direction: column; gap: 3px; font-size: 12px; }
+  .hint { font-size: 11.5px; color: var(--label); opacity: .85; line-height: 1.4; }
+  .warn { font-size: 11.5px; color: #b36b00; }
+  html[data-appearance="dark"] .warn { color: #ffb84d; }
+  .chk { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--label); }
+  .readout { font-size: 26px; font-weight: 300; text-align: center; min-height: 34px; font-variant-numeric: tabular-nums; color: var(--legend); }
+  .slider { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--label); }
+  .slider input { flex: 1; }
+  .slider .val { min-width: 54px; text-align: right; font-variant-numeric: tabular-nums; }
+  kbd { font: inherit; font-size: 11.5px; padding: 0 5px; border: 1px solid var(--bborder); border-radius: 3px; background: linear-gradient(var(--b1), var(--b3)); color: var(--btext); }
+
+  /* ---------- Aero buttons ---------- */
+  button {
+    font: inherit; color: var(--btext); position: relative; overflow: hidden; cursor: pointer;
+    padding: 6px 14px; border-radius: 3px; width: 100%;
+    border: 1px solid var(--bborder);
+    background: linear-gradient(var(--b1) 0%, var(--b2) 49%, var(--b3) 50%, var(--b4) 100%);
+    box-shadow: 0 0 0 1px var(--inset) inset, 0 1px 1px rgba(0,0,0,.08);
+    transition: box-shadow .15s, border-color .15s, background .15s;
+  }
+  .wbtn { width: 28px; padding: 0; }
+  .wbtn.close { width: 46px; }
+  button:hover:not(:disabled) {
+    border-color: var(--accent);
+    background: linear-gradient(var(--hov1) 0%, var(--hov2) 49%, var(--hov3) 50%, var(--hov4) 100%);
+    box-shadow: 0 0 0 1px var(--inset) inset, 0 0 7px var(--glow);
+  }
+  html[data-appearance="dark"] button:hover:not(:disabled) { color: #fff; }
+  button:active:not(:disabled) { box-shadow: 0 2px 4px rgba(0,0,0,.35) inset; filter: brightness(.92); }
+  .wbtn:hover:not(:disabled), .wbtn:active:not(:disabled) {
+    border-color: rgba(0,0,0,.55); filter: none; color: inherit;
+    background: linear-gradient(#e9f1fa 0%, #cfdff0 48%, #aac4e0 52%, #c4d9ee 100%);
+    box-shadow: 0 0 0 1px rgba(255,255,255,.6) inset;
+  }
+  .wbtn.close:hover:not(:disabled), .wbtn.close:active:not(:disabled) {
+    background: linear-gradient(#f0b3a6 0%, #e07a64 48%, #c8381f 52%, #e0745a 100%);
+  }
+  button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  button:disabled { opacity: .55; cursor: not-allowed; color: var(--dis); }
+  button.active { border-color: var(--accent); box-shadow: 0 0 0 1px var(--inset) inset, 0 0 10px var(--glow), 0 0 0 2px var(--accent); font-weight: 600; }
+
+  #connect {
+    padding: 9px 14px; font-weight: 600; border-color: var(--accent);
+    background: linear-gradient(var(--con1) 0%, var(--con2) 49%, var(--con3) 50%, var(--con4) 100%);
+    color: var(--btext);
+  }
+  html[data-appearance="dark"] #connect { color: #fff; }
+
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; }
+  .swatch { height: 54px; font-weight: 600; color: #000; text-shadow: 0 0 3px rgba(255,255,255,.7); border: 1px solid rgba(0,0,0,.5); padding: 0; }
+  .swatch:disabled, .status-btn:disabled { opacity: .5; color: #000; }
+  .swatch:hover:not(:disabled) { filter: brightness(1.08); box-shadow: 0 0 0 1px rgba(255,255,255,.85) inset, 0 0 8px rgba(255,255,255,.9); }
+  .swatch::after, .status-btn::after {
+    content: ""; position: absolute; left: 0; right: 0; top: 0; height: 50%; pointer-events: none;
+    background: linear-gradient(rgba(255,255,255,.6), rgba(255,255,255,.12));
+  }
+  .status-btn { font-weight: 600; border: 1px solid rgba(0,0,0,.5); color: #000; }
+  .status-btn:hover:not(:disabled) { color: #000; }
+
+  .class-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; }
+  .class-btn { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 9px 4px 7px; font-size: 12px; }
+  .class-btn .ico { width: 52px; height: 52px; filter: drop-shadow(0 1px 2px rgba(0,0,0,.35)); }
+
+  /* ---------- Form controls ---------- */
+  select, input[type=text], input[type=number], input[type=time] {
+    font: inherit; width: 100%; padding: 5px 6px; color: var(--text); border: 1px solid var(--fborder); border-radius: 3px;
+    background: linear-gradient(var(--field1), var(--field2)); box-shadow: 0 1px 2px rgba(0,0,0,.12) inset;
+  }
+  input[type=color] { width: 100%; height: 28px; padding: 1px; border: 1px solid var(--fborder); border-radius: 3px; background: var(--field1); cursor: pointer; }
+  input[type=range] { accent-color: var(--accent); }
+  input[type=checkbox] { accent-color: var(--accent); }
+  label { color: var(--label); }
+
+  /* ---------- Status bar ---------- */
+  .statusbar {
+    margin: 12px -14px -14px; padding: 5px 12px; font-size: 12px; min-height: 26px; color: var(--text);
+    background: linear-gradient(var(--sbar1), var(--sbar2)); border-top: 1px solid var(--sbarb);
+  }
+  .statusbar::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 7px; vertical-align: -1px;
+    background: radial-gradient(circle at 35% 30%, #d6ffd0, #3ec23a 60%, #1c7a1a); box-shadow: 0 0 4px #5bd957; }
+  .statusbar.off::before { background: radial-gradient(circle at 35% 30%, #eee, #aaa 60%, #777); box-shadow: none; }
+  #status { display: inline; }
+
+  /* When opened by the .exe launcher (?app=1) the browser already draws a title bar */
+  html.inapp body { padding: 0; }
+  html.inapp .win { max-width: none; min-height: 100vh; border-radius: 0; border-width: 0; box-shadow: none; padding-top: 7px; }
+  html.inapp .titlebar { display: none; }
+  html.inapp .client { max-width: 560px; margin: 0 auto; }
+</style>
+</head>
+<body>
+<div class="win">
+  <div class="titlebar">
+    <svg class="appico" viewBox="0 0 16 16"><rect x="1" y="3" width="14" height="9" rx="1.5" fill="#cfd3d8" stroke="#6b7480"/><rect x="8" y="4.5" width="5" height="2" rx="1" fill="#ff4d4d"/><rect x="2" y="13" width="12" height="1.6" rx=".8" fill="#6b7480"/></svg>
+    <span class="title">Dell Activity Light</span>
+    <div class="wbtns" aria-hidden="true">
+      <button class="wbtn" tabindex="-1"><svg width="10" height="8" viewBox="0 0 10 8"><rect x="1" y="5" width="7" height="2.5" fill="#fff" stroke="#3b4a5c" stroke-width="1"/></svg></button>
+      <button class="wbtn" tabindex="-1"><svg width="10" height="9" viewBox="0 0 10 9"><rect x="1" y="1" width="8" height="7" fill="none" stroke="#3b4a5c" stroke-width="1.6"/><rect x="1" y="1" width="8" height="2.2" fill="#3b4a5c"/></svg></button>
+      <button class="wbtn close" tabindex="-1"><svg width="12" height="10" viewBox="0 0 12 10"><path d="M2 1 L10 9 M10 1 L2 9" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><path d="M2 1 L10 9 M10 1 L2 9" stroke="#5b1208" stroke-width=".8" stroke-linecap="round" opacity=".6"/></svg></button>
+    </div>
+  </div>
+  <div class="client">
+
+    <button id="connect">Connect to light</button>
+
+    <details class="group" id="appearance">
+      <summary class="legend">Appearance &amp; settings</summary>
+      <div class="row">
+        <label>Mode
+          <select id="modeSel">
+            <option value="light">Bright</option>
+            <option value="dark">Dark</option>
+            <option value="auto">Match system</option>
+          </select>
+        </label>
+        <label>Colors
+          <select id="schemeSel">
+            <option value="aero">Aero Blue</option>
+            <option value="emerald">Emerald</option>
+            <option value="sunset">Sunset</option>
+            <option value="violet">Violet</option>
+            <option value="rose">Rose</option>
+            <option value="graphite">Graphite</option>
+            <option value="custom">Custom...</option>
+          </select>
+        </label>
+      </div>
+      <div class="row" id="customBox" hidden>
+        <label>Accent <input type="color" id="cAccent"></label>
+        <label>Window glass <input type="color" id="cWin"></label>
+        <label>Desktop <input type="color" id="cDesk"></label>
+      </div>
+      <label class="chk"><input type="checkbox" id="restore"> Remember the last color and turn it on when I connect</label>
+      <button id="resetSettings">Reset all settings</button>
+    </details>
+
+    <div class="group">
+      <div class="legend">Colors</div>
+      <div class="grid" id="grid"></div>
+    </div>
+
+    <div class="group">
+      <div class="legend">Classroom</div>
+      <div class="class-row">
+        <button class="class-btn needs-dev" id="clHand" disabled title="Blue light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" class="ico">
+  <defs><linearGradient id="gh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1fa2e0"/><stop offset="1" stop-color="#0a74b8"/></linearGradient></defs>
+  <rect width="96" height="96" rx="12" fill="url(#gh)"/>
+  <g fill="#fff">
+    <rect x="29" y="22" width="9" height="34" rx="4.5"/>
+    <rect x="40" y="14" width="9" height="42" rx="4.5"/>
+    <rect x="51" y="18" width="9" height="38" rx="4.5"/>
+    <rect x="62" y="28" width="8.5" height="30" rx="4.25"/>
+    <path d="M26 52 L20 44 a4.6 4.6 0 0 0 -7 6 L27 70 C30 80 38 84 48 84 H54 C64 84 71 77 71 66 V52 Z"/>
+  </g>
+</svg><span>Raise hand</span></button>
+        <button class="class-btn needs-dev" id="clQ" disabled title="Red light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" class="ico">
+  <defs><linearGradient id="gq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8283d"/><stop offset="1" stop-color="#b4101f"/></linearGradient></defs>
+  <rect width="96" height="96" rx="12" fill="url(#gq)"/>
+  <path d="M34 36 C34 26 41 21 49 21 C58 21 64 26.500 64 34 C64 41 59 44 55 47.500 C51.500 50.500 50 53 50 58" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="50" cy="75" r="6.500" fill="#fff"/>
+</svg><span>Answer question</span></button>
+        <button class="class-btn needs-dev" id="clDisc" disabled title="Yellow light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" class="ico">
+  <defs><linearGradient id="gd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0b21c"/><stop offset="1" stop-color="#c98500"/></linearGradient></defs>
+  <rect width="96" height="96" rx="12" fill="url(#gd)"/>
+  <path d="M14 38 C14 27 23 20 35 20 C47 20 56 27 56 38 C56 49 47 56 35 56 C32 56 29.500 55.600 27 54.800 L17 61 L19.500 51 C16 48 14 43.500 14 38 Z" fill="#fff" opacity="0.85"/>
+  <path d="M38 52 C38 42 47 36 58 36 C69 36 78 42 78 52 C78 58 75 62.500 70 65.500 L72 75 L62 69.500 C60.700 69.800 59.400 69.900 58 69.900 C47 69.900 38 63 38 52 Z" fill="#fff"/>
+  <rect x="55.500" y="45" width="5" height="12" rx="2.500" fill="#d99200"/>
+  <circle cx="58" cy="62" r="3" fill="#d99200"/>
+</svg><span>Discussion</span></button>
+      </div>
+    </div>
+
+    <div class="group">
+      <div class="legend">Effects</div>
+      <button class="needs-dev" disabled data-mode="disco" data-start="Start disco" data-stop="Stop disco">Start disco</button>
+      <div class="row">
+        <select id="patSel">
+          <option value="rainbow">Rainbow cycle</option>
+          <option value="slow">Slow color fade</option>
+          <option value="police">Police lights</option>
+          <option value="strobe">Strobe</option>
+          <option value="fire">Fire flicker</option>
+        </select>
+        <button class="needs-dev" disabled data-mode="pattern" data-start="Start pattern" data-stop="Stop pattern">Start pattern</button>
+      </div>
+      <div class="slider">Speed <input type="range" id="speed" min="80" max="1000" step="10"> <span class="val" id="speedLabel"></span></div>
+      <div class="warn">Police and strobe flash quickly. Skip them if flashing lights bother you.</div>
+    </div>
+
+    <div class="group">
+      <div class="legend">Music</div>
+      <select id="musicSrc">
+        <option value="mic">Source: Microphone</option>
+        <option value="tab">Source: Computer audio</option>
+      </select>
+      <button class="needs-dev" disabled data-mode="music" data-start="Start music mode" data-stop="Stop music mode">Start music mode</button>
+      <div class="slider">Sensitivity <input type="range" id="sens" min="1" max="10"></div>
+    </div>
+
+    <div class="group">
+      <div class="legend">Status light</div>
+      <div class="grid" style="grid-template-columns:repeat(2,1fr)">
+        <button class="status-btn needs-dev" id="stBusy" disabled style="background:#ff3b30">Busy</button>
+        <button class="status-btn needs-dev" id="stFree" disabled style="background:#34c759">Free</button>
+        <button class="status-btn needs-dev" id="stAway" disabled style="background:#ffd60a">Away</button>
+        <button class="status-btn needs-dev" id="stAir" disabled style="background:#ff3b30" data-mode="onair" data-start="On air (blinking)" data-stop="Stop on air">On air (blinking)</button>
+      </div>
+    </div>
+
+    <div class="group">
+      <div class="legend">Breathing fade (experimental)</div>
+      <select id="breathColor"></select>
+      <button class="needs-dev" disabled data-mode="breath" data-start="Start breathing" data-stop="Stop breathing">Start breathing</button>
+      <div class="slider">Breath length <input type="range" id="breathSpeed" min="1" max="8"></div>
+    </div>
+
+    <div class="group">
+      <div class="legend">Timer / Pomodoro</div>
+      <div class="row">
+        <label>Work (minutes) <input type="number" id="workMin" min="0.05" step="any"></label>
+        <label>Break (minutes) <input type="number" id="brkMin" min="0" step="any"></label>
+      </div>
+      <label class="chk"><input type="checkbox" id="pomoRepeat"> Repeat work and break cycles</label>
+      <button class="needs-dev" disabled data-mode="timer" data-start="Start timer" data-stop="Stop timer">Start timer</button>
+      <div class="readout" id="timerReadout"></div>
+      <div class="hint">Green while you work, yellow near the end, red blinks when time is up, then cyan for the break.</div>
+    </div>
+
+    <div class="group">
+      <div class="legend">Alarm</div>
+      <div class="row">
+        <label>Time <input type="time" id="alarmTime"></label>
+        <label>Label (optional) <input type="text" id="alarmText" maxlength="40"></label>
+      </div>
+      <label class="chk"><input type="checkbox" id="alarmDaily"> Repeat every day</label>
+      <button id="armBtn">Arm alarm</button>
+      <div class="hint" id="alarmInfo">The light flashes red and white at that time. Keep this window open and the light connected.</div>
+    </div>
+
+    <div class="group">
+      <div class="legend">Morse code</div>
+      <input type="text" id="morseText" maxlength="80" placeholder="Type a message">
+      <div class="hint" id="morseOut"></div>
+      <div class="row">
+        <label>Light color <select id="morseColor"></select></label>
+        <label class="chk" style="flex-direction:row;align-items:center;padding-bottom:5px"><input type="checkbox" id="morseRepeat"> Repeat</label>
+      </div>
+      <div class="slider">Dot length <input type="range" id="morseUnit" min="80" max="500" step="10"> <span class="val" id="morseUnitLabel"></span></div>
+      <button class="needs-dev" disabled data-mode="morse" data-start="Send message" data-stop="Stop sending">Send message</button>
+    </div>
+
+    <details class="group" id="othermodel">
+      <summary class="legend">Other Dell model (advanced)</summary>
+      <div class="hint">This page is made for the Chromebook 11 3180, whose light is USB device <b>04d8:0b28</b>. On another model the ID or colors may be different. Change the IDs, or show every USB device and pick the light yourself, then press Connect and use the test.</div>
+      <div class="row">
+        <label>Vendor ID (hex) <input type="text" id="vidIn" maxlength="6" spellcheck="false" placeholder="04d8"></label>
+        <label>Product ID (hex) <input type="text" id="pidIn" maxlength="6" spellcheck="false" placeholder="0b28"></label>
+      </div>
+      <label class="chk"><input type="checkbox" id="anyDevice"> Show every USB device in the Connect list</label>
+      <button class="needs-dev" disabled data-mode="test" data-start="Test the colors" data-stop="Stop test">Test the colors</button>
+      <div class="hint" id="devInfo">Not connected.</div>
+      <div class="hint">If the colors on your model do not match, tell us on GitHub which ones worked.</div>
+    </details>
+
+    <details class="group">
+      <summary class="legend">Keyboard shortcuts</summary>
+      <div class="hint"><kbd>1</kbd> to <kbd>7</kbd> colors in order (red, green, blue, yellow, magenta, cyan, white)<br>
+        <kbd>Space</kbd> disco on or off<br>
+        <kbd>0</kbd> or <kbd>Esc</kbd> turn the light off<br>
+        They work after you connect, when you aren't typing in a box.</div>
+    </details>
+
+    <div class="statusbar off" id="sbar"><span id="status">Not connected.</span></div>
+  </div>
+</div>
+
+<script>
+try { if (/[?&]app=1/.test(location.search)) document.documentElement.classList.add('inapp'); } catch (e) {}
+</script>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+
+/* ======================= Light basics ======================= */
+const COLORS = {
+  red: [0x01, '#ff3b30'], green: [0x02, '#34c759'], blue: [0x03, '#0a84ff'],
+  yellow: [0x04, '#ffd60a'], magenta: [0x05, '#ff2dff'], cyan: [0x06, '#00e5ff'],
+  white: [0x07, '#ffffff']
+};
+const RED = 1, GREEN = 2, BLUE = 3, YELLOW = 4, MAGENTA = 5, CYAN = 6, WHITE = 7, OFF = 0x08;
+const CODES = Object.values(COLORS).map(c => c[0]);
+const NAMES = Object.keys(COLORS);
+const DEFAULT_VID = 0x04d8, DEFAULT_PID = 0x0b28;      // Dell Chromebook 11 3180
+function parseHex(s, fallback) {
+  const t = String(s || '').trim().replace(/^0x/i, '');
+  if (!/^[0-9a-f]{1,4}$/i.test(t)) return fallback;
+  return parseInt(t, 16);
+}
+const hex4 = n => n.toString(16).padStart(4, '0');
+function lightIds() { return { vendorId: parseHex(settings.vid, DEFAULT_VID), productId: parseHex(settings.pid, DEFAULT_PID) }; }
+
+let device = null;
+const statusEl = $('status');
+function say(t) {
+  statusEl.textContent = t;
+  $('sbar').classList.toggle('off', !device);
+}
+
+function buildCommand(colorCode) {
+  const cmd = new Uint8Array(64).fill(0xff);
+  cmd[0] = 0x11;
+  cmd[1] = colorCode;
+  cmd[3] = Math.floor(Math.random() * 255);
+  const raw = 21 * cmd[0] ** 2 + 19 * cmd[1] - 3 * cmd[3];
+  cmd[2] = ((raw % 255) + 255) % 255;
+  return cmd;
+}
+
+/* Raw send. Returns true on success. Does not touch the running mode. */
+async function send(colorCode) {
+  if (!device) { say('Connect first.'); return false; }
+  const cmd = buildCommand(colorCode);
+  try {
+    // Byte 0 is the HID report ID, the rest is the payload
+    await device.sendReport(cmd[0], cmd.slice(1));
+    return true;
+  } catch (e1) {
+    try {
+      // Fallback: unnumbered report with all 64 bytes
+      await device.sendReport(0, cmd);
+      return true;
+    } catch (e2) {
+      say('Failed: ' + e2.message);
+      stopAll();
+      return false;
+    }
+  }
+}
+
+/* Timers that keep running when the window is in the background (a worker has its own clock). */
+let timerWorker = null; const timerCallbacks = new Map(); let timerId = 0;
+try {
+  timerWorker = new Worker(URL.createObjectURL(new Blob(
+    ['onmessage=function(e){var d=e.data;setTimeout(function(){postMessage(d.id)},d.ms)}'], { type: 'text/javascript' })));
+  timerWorker.onmessage = e => { const f = timerCallbacks.get(e.data); if (f) { timerCallbacks.delete(e.data); f(); } };
+} catch (e) { timerWorker = null; }
+const sleep = ms => new Promise(r => {
+  if (!timerWorker) return setTimeout(r, ms);
+  const id = ++timerId; timerCallbacks.set(id, r); timerWorker.postMessage({ id, ms });
+});
+const tick = () => new Promise(r => setTimeout(r, 0));
+
+/* ======================= Settings (saved in this browser) ======================= */
+const KEY = 'dell-activity-light.v1';
+const SCHEMES = {
+  aero:     { accent: '#3c9cdc', win: '#aad2f5', desk: '#2a73c2' },
+  emerald:  { accent: '#2fae6a', win: '#a9e3c2', desk: '#1f8a5a' },
+  sunset:   { accent: '#f0852d', win: '#f7cfa4', desk: '#c8561f' },
+  violet:   { accent: '#8a5bd6', win: '#d2bff2', desk: '#5a3aa8' },
+  rose:     { accent: '#e0527f', win: '#f4bccd', desk: '#b53060' },
+  graphite: { accent: '#7f8c9a', win: '#cfd5db', desk: '#3b4450' }
+};
+const defaults = () => ({
+  mode: 'light', scheme: 'aero', customSet: false, custom: { ...SCHEMES.aero },
+  restore: true, lastColor: null,
+  speed: 300, pattern: 'rainbow', musicSrc: 'mic', sens: 5,
+  breathColor: 7, breathSpeed: 4,
+  work: 25, brk: 5, pomoRepeat: true,
+  alarmTime: '', alarmText: '', alarmDaily: false,
+  morseText: 'SOS', morseUnit: 200, morseColor: 7, morseRepeat: false,
+  vid: '04d8', pid: '0b28', anyDevice: false
+});
+let settings = defaults();
+function loadSettings() {
+  try {
+    const s = JSON.parse(localStorage.getItem(KEY) || 'null');
+    if (s && typeof s === 'object') {
+      Object.assign(settings, s);
+      settings.custom = Object.assign({ ...SCHEMES.aero }, s.custom || {});
+    }
+  } catch (e) { /* storage blocked or corrupted: use defaults */ }
+}
+function saveSettings() { try { localStorage.setItem(KEY, JSON.stringify(settings)); } catch (e) { /* ignore */ } }
+
+const bindings = [];
+let syncing = false;
+function bind(id, key, cb) {
+  const el = $(id), cbx = el.type === 'checkbox';
+  bindings.push({ el, key, cbx, cb });
+  const handler = () => { settings[key] = cbx ? el.checked : el.value; saveSettings(); if (cb) cb(); };
+  el.addEventListener('input', handler);
+  el.addEventListener('change', handler);
+}
+function syncControls() {
+  syncing = true;
+  for (const b of bindings) {
+    const v = settings[b.key];
+    if (b.cbx) b.el.checked = !!v; else if (v != null) b.el.value = v;
+    if (b.cb) b.cb();
+  }
+  setPickers();
+  syncing = false;
+}
+
+/* ======================= Themes ======================= */
+const hex2rgb = h => { h = h.replace('#', ''); if (h.length === 3) h = h.split('').map(c => c + c).join(''); const n = parseInt(h, 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; };
+const rgb2hex = a => '#' + a.map(v => Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, '0')).join('');
+const mix = (a, b, t) => { const A = hex2rgb(a), B = hex2rgb(b); return rgb2hex(A.map((v, i) => v + (B[i] - v) * t)); };
+const rgba = (h, al) => { const [r, g, b] = hex2rgb(h); return `rgba(${r},${g},${b},${al})`; };
+let lastPreset = 'aero';
+const sysDark = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+function applyTheme() {
+  const dark = settings.mode === 'dark' || (settings.mode === 'auto' && sysDark && sysDark.matches);
+  const sc = settings.scheme === 'custom' ? settings.custom : (SCHEMES[settings.scheme] || SCHEMES.aero);
+  if (settings.scheme !== 'custom' && SCHEMES[settings.scheme]) lastPreset = settings.scheme;
+  const root = document.documentElement;
+  root.dataset.appearance = dark ? 'dark' : 'light';
+  const set = (k, v) => root.style.setProperty(k, v);
+  const a = sc.accent;
+  set('--accent', a);
+  set('--glow', rgba(a, .55));
+  if (!dark) {
+    set('--hov1', mix(a, '#fff', .88)); set('--hov2', mix(a, '#fff', .78)); set('--hov3', mix(a, '#fff', .55)); set('--hov4', mix(a, '#fff', .32));
+    set('--con1', mix(a, '#fff', .78)); set('--con2', mix(a, '#fff', .62)); set('--con3', mix(a, '#fff', .35)); set('--con4', mix(a, '#fff', .15));
+    set('--legend', mix(a, '#000', .6));
+    set('--win-bg', rgba(sc.win, .55));
+    const d = sc.desk;
+    set('--desk', `linear-gradient(160deg, ${mix(d, '#fff', .2)} 0%, ${d} 45%, ${mix(d, '#000', .5)} 100%)`);
+  } else {
+    set('--hov1', mix(a, '#000', .35)); set('--hov2', mix(a, '#000', .45)); set('--hov3', mix(a, '#000', .2)); set('--hov4', mix(a, '#000', .05));
+    set('--con1', mix(a, '#000', .2)); set('--con2', mix(a, '#000', .3)); set('--con3', mix(a, '#000', .1)); set('--con4', a);
+    set('--legend', mix(a, '#fff', .45));
+    set('--win-bg', rgba(mix(sc.win, '#000', .78), .62));
+    const d = mix(sc.desk, '#000', .55);
+    set('--desk', `linear-gradient(160deg, ${mix(d, '#fff', .1)} 0%, ${d} 45%, ${mix(d, '#000', .6)} 100%)`);
+  }
+}
+function showCustom() { $('customBox').hidden = settings.scheme !== 'custom'; }
+function setPickers() {
+  $('cAccent').value = settings.custom.accent; $('cWin').value = settings.custom.win; $('cDesk').value = settings.custom.desk;
+}
+
+/* ======================= Mode controller =======================
+   One mode runs at a time. Every mode is an async function that keeps going while alive() is true.
+   stopAll() ends whatever is running (disco, patterns, music, timer, ...). */
+let runId = 0, active = null, cleanupFn = null;
+function stopAll() {
+  runId++;
+  active = null;
+  if (cleanupFn) { try { cleanupFn(); } catch (e) { /* ignore */ } cleanupFn = null; }
+  refreshButtons();
+}
+function refreshButtons() {
+  document.querySelectorAll('button[data-mode]').forEach(b => {
+    const on = b.dataset.mode === active;
+    b.classList.toggle('active', on);
+    b.textContent = on ? b.dataset.stop : b.dataset.start;
+  });
+}
+function startMode(name) {
+  const m = MODES[name];
+  stopAll();
+  const id = runId;
+  active = name; cleanupFn = m.cleanup || null;
+  refreshButtons();
+  say(typeof m.label === 'function' ? m.label() : m.label);
+  const alive = () => id === runId;
+  (async () => {
+    try { await m.run(alive); } catch (e) { if (alive()) say('Error: ' + e.message); }
+    if (alive()) stopAll();       // finished on its own
+  })();
+}
+function toggleMode(name) {
+  if (!device) { say('Connect first.'); return; }
+  if (active === name) { stopAll(); say('Stopped.'); return; }
+  startMode(name);
+}
+/* A solid color (also used by Status and Classroom). Stops any running mode first. */
+async function setColor(code, label) {
+  stopAll();
+  if (await send(code)) {
+    settings.lastColor = code; saveSettings();
+    say(label || 'Sent.');
+  }
+}
+
+/* ---- Disco ---- */
+async function discoRun(alive) {
+  let last = 0;
+  while (alive()) {
+    let c; do { c = CODES[Math.floor(Math.random() * CODES.length)]; } while (c === last);
+    last = c;
+    await send(c);
+    await sleep(Number(settings.speed));
+  }
+}
+
+/* ---- Patterns ---- */
+const RAINBOW = [RED, YELLOW, GREEN, CYAN, BLUE, MAGENTA];
+const PATTERNS = {
+  rainbow: { label: 'Rainbow cycle', run: async alive => { let i = 0; while (alive()) { await send(RAINBOW[i++ % 6]); await sleep(Number(settings.speed)); } } },
+  slow:    { label: 'Slow color fade', run: async alive => { let i = 0; while (alive()) { await send(RAINBOW[i++ % 6]); await sleep(Number(settings.speed) * 5); } } },
+  police:  { label: 'Police lights', run: async alive => {
+      const seq = [RED, OFF, RED, OFF, BLUE, OFF, BLUE, OFF]; let i = 0;
+      while (alive()) { await send(seq[i++ % seq.length]); await sleep(Math.max(60, Number(settings.speed) / 2)); } } },
+  strobe:  { label: 'Strobe', run: async alive => {
+      let on = true;
+      while (alive()) { await send(on ? WHITE : OFF); on = !on; await sleep(Math.max(100, Number(settings.speed) / 3)); } } },
+  fire:    { label: 'Fire flicker', run: async alive => {
+      const pool = [RED, RED, YELLOW, RED, YELLOW];
+      while (alive()) { await send(pool[Math.floor(Math.random() * pool.length)]); await sleep(60 + Math.random() * 180); } } }
+};
+async function patternRun(alive) { await (PATTERNS[settings.pattern] || PATTERNS.rainbow).run(alive); }
+
+/* ---- Music (reacts to the bass) ---- */
+let audioCtx = null, musicStream = null;
+function musicCleanup() {
+  if (musicStream) musicStream.getTracks().forEach(t => t.stop());
+  if (audioCtx) audioCtx.close();
+  musicStream = audioCtx = null;
+}
+async function musicRun(alive) {
+  let stream;
+  try {
+    stream = settings.musicSrc === 'tab'
+      ? await navigator.mediaDevices.getDisplayMedia({ video: true, audio: true })
+      : await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
+  } catch (e) { say('Could not get audio: ' + e.message); return; }
+  if (!alive()) { stream.getTracks().forEach(t => t.stop()); return; }
+  if (!stream.getAudioTracks().length) {
+    stream.getTracks().forEach(t => t.stop());
+    say('No audio was shared. Pick a source that has sound and tick "Share audio".'); return;
+  }
+  musicStream = stream;
+  audioCtx = new AudioContext();
+  const analyser = audioCtx.createAnalyser();
+  analyser.fftSize = 1024; analyser.smoothingTimeConstant = 0.2;
+  audioCtx.createMediaStreamSource(new MediaStream(stream.getAudioTracks())).connect(analyser);
+  const bins = new Uint8Array(analyser.frequencyBinCount);
+  let avg = 0, lastBeat = 0, quietSince = 0, isOff = false, last = 0;
+  say('Music mode running. Keep this window visible.');
+  while (alive()) {
+    analyser.getByteFrequencyData(bins);
+    let sum = 0; for (let i = 1; i <= 6; i++) sum += bins[i];   // bass, roughly 45-300 Hz
+    const energy = sum / 6;
+    avg = avg * 0.95 + energy * 0.05;
+    const now = performance.now();
+    const factor = 1.7 - Number(settings.sens) * 0.06;           // higher sensitivity = lower threshold
+    if (energy > 35 && energy > avg * factor && now - lastBeat > 140) {
+      lastBeat = now; quietSince = 0; isOff = false;
+      let c; do { c = CODES[Math.floor(Math.random() * CODES.length)]; } while (c === last);
+      last = c; await send(c);
+    } else if (energy < 20) {
+      if (!quietSince) quietSince = now;
+      if (!isOff && now - quietSince > 1500) { isOff = true; await send(OFF); }
+    } else { quietSince = 0; }
+    await sleep(30);
+  }
+}
+
+/* ---- On air ---- */
+async function onAirRun(alive) {
+  while (alive()) {
+    await send(RED); await sleep(1000);
+    if (!alive()) break;
+    await send(OFF); await sleep(600);
+  }
+}
+
+/* ---- Breathing (software PWM: fast on/off, the "on" share follows a sine wave) ---- */
+async function breathRun(alive) {
+  const code = Number(settings.breathColor), CYCLE = 20;   // 20 ms per on/off cycle
+  let state = null, writes = 0, lastReport = performance.now();
+  while (alive()) {
+    const now = performance.now();
+    const period = Number(settings.breathSpeed) * 1000;
+    const b = (1 - Math.cos(2 * Math.PI * (now % period) / period)) / 2;
+    const duty = b * b;
+    const want = ((now % CYCLE) / CYCLE) < duty;
+    if (want !== state) { state = want; await send(want ? code : OFF); writes++; }
+    else { await tick(); }
+    if (now - lastReport > 2000) {
+      if (alive()) say('Breathing... about ' + Math.round(writes * 1000 / (now - lastReport)) + ' updates/sec');
+      writes = 0; lastReport = now;
+    }
+  }
+}
+
+/* ---- Timer / Pomodoro ---- */
+const fmtClock = s => Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+async function timerPhase(label, secs, color, warnSecs, alive) {
+  const end = performance.now() + secs * 1000;
+  let current = null;
+  while (alive()) {
+    const left = Math.max(0, Math.ceil((end - performance.now()) / 1000));
+    $('timerReadout').textContent = label + '  ' + fmtClock(left);
+    const want = (warnSecs > 0 && left <= warnSecs) ? YELLOW : color;
+    if (want !== current) { current = want; await send(want); }
+    if (left <= 0) break;
+    await sleep(200);
+  }
+}
+async function blinkFor(code, ms, alive) {
+  const t0 = performance.now();
+  while (alive() && performance.now() - t0 < ms) {
+    await send(code); await sleep(450);
+    if (!alive()) break;
+    await send(OFF); await sleep(350);
+  }
+}
+async function timerRun(alive) {
+  const work = Math.max(3, Math.round(Number(settings.work) * 60));
+  const brk = Math.max(0, Math.round(Number(settings.brk) * 60));
+  let cycle = 0;
+  do {
+    cycle++;
+    await timerPhase('Work ' + cycle, work, GREEN, Math.min(60, Math.floor(work * 0.25)), alive);
+    if (!alive()) return;
+    await blinkFor(RED, 8000, alive);
+    if (!alive()) return;
+    if (brk > 0) {
+      await timerPhase('Break', brk, CYAN, 0, alive);
+      if (!alive()) return;
+      await blinkFor(WHITE, 6000, alive);
+      if (!alive()) return;
+    }
+  } while (settings.pomoRepeat && alive());
+  if (alive()) { await send(OFF); say('Timer finished.'); }
+}
+
+/* ---- Morse ---- */
+const MORSE = { A:'.-',B:'-...',C:'-.-.',D:'-..',E:'.',F:'..-.',G:'--.',H:'....',I:'..',J:'.---',K:'-.-',L:'.-..',M:'--',N:'-.',O:'---',P:'.--.',Q:'--.-',R:'.-.',S:'...',T:'-',U:'..-',V:'...-',W:'.--',X:'-..-',Y:'-.--',Z:'--..',
+  '0':'-----','1':'.----','2':'..---','3':'...--','4':'....-','5':'.....','6':'-....','7':'--...','8':'---..','9':'----.',
+  '.':'.-.-.-',',':'--..--','?':'..--..','/':'-..-.','-':'-....-','!':'-.-.--' };
+function morseWords(text) {
+  return text.toUpperCase().split(/\s+/).map(w => [...w].map(c => MORSE[c]).filter(Boolean)).filter(w => w.length);
+}
+function updateMorsePreview() {
+  const w = morseWords(settings.morseText);
+  $('morseOut').textContent = w.length ? w.map(x => x.join(' ')).join('  /  ') : 'Letters, numbers and . , ? / - ! are supported.';
+}
+async function morseRun(alive) {
+  const color = Number(settings.morseColor);
+  const words = morseWords(settings.morseText);
+  if (!words.length) { say('Type a message first.'); return; }
+  do {
+    for (let wi = 0; wi < words.length && alive(); wi++) {
+      const letters = words[wi];
+      for (let li = 0; li < letters.length && alive(); li++) {
+        for (const sym of letters[li]) {
+          if (!alive()) return;
+          const unit = Number(settings.morseUnit);
+          await send(color); await sleep(unit * (sym === '.' ? 1 : 3));
+          await send(OFF); await sleep(unit);
+        }
+        await sleep(Number(settings.morseUnit) * 2);          // gap between letters = 3 units in total
+      }
+      await sleep(Number(settings.morseUnit) * 4);            // gap between words = 7 units in total
+    }
+    if (alive() && settings.morseRepeat) await sleep(Number(settings.morseUnit) * 7);
+  } while (alive() && settings.morseRepeat);
+  if (alive()) await send(OFF);
+}
+
+/* ---- Alarm ---- */
+let alarmOn = false, alarmTarget = 0, alarmSeq = 0;
+function nextTarget(hhmm) {
+  const [h, m] = hhmm.split(':').map(Number);
+  const d = new Date(); d.setHours(h, m, 0, 0);
+  if (d.getTime() <= Date.now()) d.setDate(d.getDate() + 1);
+  return d.getTime();
+}
+function fmtLeft(ms) {
+  const s = Math.max(0, Math.round(ms / 1000)), h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60);
+  return h ? `${h}h ${m}m` : m ? `${m}m ${s % 60}s` : `${s}s`;
+}
+function disarm() {
+  alarmOn = false; alarmSeq++;
+  $('armBtn').textContent = 'Arm alarm'; $('armBtn').classList.remove('active');
+  $('alarmInfo').textContent = 'The light flashes red and white at that time. Keep this window open and the light connected.';
+}
+async function alarmLoop(id) {
+  while (alarmOn && alarmSeq === id) {
+    const left = alarmTarget - Date.now();
+    if (left <= 0) {
+      if (settings.alarmDaily) alarmTarget = nextTarget(settings.alarmTime); else disarm();
+      if (device) startMode('alarm'); else say('Alarm! (the light is not connected)');
+      if (!alarmOn) return;
+      continue;
+    }
+    $('alarmInfo').textContent = 'Armed for ' + settings.alarmTime + ', in ' + fmtLeft(left) + '.';
+    await sleep(Math.min(1000, left));
+  }
+}
+async function alarmFlashRun(alive) {
+  const t0 = Date.now();
+  document.title = 'Alarm! ' + (settings.alarmText || '');
+  while (alive() && Date.now() - t0 < 60000) {
+    await send(RED); await sleep(500);
+    if (!alive()) break;
+    await send(WHITE); await sleep(500);
+  }
+  if (alive()) await send(OFF);
+}
+function alarmCleanup() { document.title = 'Dell Activity Light'; }
+$('armBtn').onclick = () => {
+  if (alarmOn) { disarm(); say('Alarm cancelled.'); return; }
+  if (!settings.alarmTime) { say('Pick an alarm time first.'); return; }
+  alarmOn = true; alarmTarget = nextTarget(settings.alarmTime); alarmSeq++;
+  $('armBtn').textContent = 'Cancel alarm'; $('armBtn').classList.add('active');
+  alarmLoop(alarmSeq);
+};
+
+/* ---- Color test (for other models): red, green, blue, yellow, magenta, cyan, white, off ---- */
+async function testRun(alive) {
+  for (let i = 0; i < CODES.length && alive(); i++) {
+    say('Testing: ' + NAMES[i] + ' (' + (i + 1) + ' of ' + CODES.length + ')');
+    await send(CODES[i]); await sleep(1000);
+  }
+  if (alive()) { await send(OFF); say('Test finished. Did the colors match the names?'); }
+}
+
+const MODES = {
+  disco:   { label: 'Disco running...', run: discoRun },
+  pattern: { label: () => 'Pattern: ' + (PATTERNS[settings.pattern] || PATTERNS.rainbow).label, run: patternRun },
+  music:   { label: 'Starting music mode...', run: musicRun, cleanup: musicCleanup },
+  onair:   { label: 'Status: On air (blinking)', run: onAirRun },
+  breath:  { label: 'Breathing...', run: breathRun },
+  timer:   { label: 'Timer running...', run: timerRun, cleanup: () => { $('timerReadout').textContent = ''; } },
+  morse:   { label: () => 'Sending: ' + settings.morseText, run: morseRun },
+  test:    { label: 'Testing: watch the light...', run: testRun },
+  alarm:   { label: () => 'Alarm! ' + (settings.alarmText || ''), run: alarmFlashRun, cleanup: alarmCleanup }
+};
+
+/* ======================= Connecting ======================= */
+function enable(on) { document.querySelectorAll('.needs-dev').forEach(b => b.disabled = !on); }
+
+async function useDevice(d, fromAuto) {
+  if (!d.opened) await d.open();
+  device = d;
+  enable(true);
+  const who = (d.productName ? d.productName + ' ' : '') + '(' + hex4(d.vendorId) + ':' + hex4(d.productId) + ')';
+  $('devInfo').textContent = 'Connected to ' + who + '.';
+  say((fromAuto ? 'Reconnected to ' : 'Connected to ') + who + '. Pick a color.');
+  if (settings.restore && settings.lastColor) {
+    if (await send(settings.lastColor)) say('Connected. Restored your last color.');
+  }
+}
+$('connect').onclick = async () => {
+  if (!('hid' in navigator)) {
+    return say('WebHID is not supported. Use Chrome or Edge (version 89+), opened as its own window.');
+  }
+  try {
+    const found = await navigator.hid.requestDevice({ filters: settings.anyDevice ? [] : [lightIds()] });
+    if (!found.length) return say('No device selected.');
+    await useDevice(found[0], false);
+  } catch (e) {
+    say('Could not connect: ' + e.message);
+  }
+};
+async function autoConnect() {
+  if (!('hid' in navigator) || !navigator.hid.getDevices) return;
+  try {
+    const ids = lightIds();
+    const known = settings.anyDevice ? [] : (await navigator.hid.getDevices()).filter(d => d.vendorId === ids.vendorId && d.productId === ids.productId);
+    if (known.length) await useDevice(known[0], true);
+  } catch (e) { /* needs a click on Connect */ }
+  try {
+    navigator.hid.addEventListener('disconnect', ev => {
+      if (device && ev.device === device) {
+        stopAll(); device = null; enable(false); $('devInfo').textContent = 'Not connected.'; say('The light was disconnected.');
+      }
+    });
+  } catch (e) { /* ignore */ }
+}
+
+/* ======================= Build the UI ======================= */
+const grid = $('grid');
+for (const [name, [code, hex]] of Object.entries(COLORS)) {
+  const b = document.createElement('button');
+  b.className = 'swatch needs-dev'; b.style.background = hex; b.textContent = name; b.disabled = true;
+  b.onclick = () => setColor(code, 'Color: ' + name);
+  grid.appendChild(b);
+}
+{ // the 8th cell is "off"
+  const b = document.createElement('button');
+  b.className = 'swatch needs-dev'; b.id = 'off'; b.textContent = 'off'; b.disabled = true;
+  b.style.background = '#262626'; b.style.color = '#fff'; b.style.textShadow = 'none';
+  b.onclick = () => setColor(OFF, 'Light off');
+  grid.appendChild(b);
+}
+for (const id of ['breathColor', 'morseColor']) {
+  for (const [name, [code]] of Object.entries(COLORS)) {
+    const o = document.createElement('option'); o.value = code; o.textContent = name[0].toUpperCase() + name.slice(1);
+    $(id).appendChild(o);
+  }
+}
+
+$('clHand').onclick = () => setColor(BLUE, 'Raise hand');
+$('clQ').onclick = () => setColor(RED, 'Answer question');
+$('clDisc').onclick = () => setColor(YELLOW, 'Discussion');
+$('stBusy').onclick = () => setColor(RED, 'Status: Busy');
+$('stFree').onclick = () => setColor(GREEN, 'Status: Free');
+$('stAway').onclick = () => setColor(YELLOW, 'Status: Away');
+
+document.querySelectorAll('button[data-mode]').forEach(b => { b.onclick = () => toggleMode(b.dataset.mode); });
+
+/* ---- settings controls ---- */
+loadSettings();
+bind('modeSel', 'mode', applyTheme);
+bind('schemeSel', 'scheme', () => {
+  if (settings.scheme === 'custom' && !settings.customSet && !syncing) {
+    settings.custom = { ...SCHEMES[lastPreset] }; saveSettings(); setPickers();
+  }
+  showCustom(); applyTheme();
+});
+for (const [id, k] of [['cAccent', 'accent'], ['cWin', 'win'], ['cDesk', 'desk']]) {
+  $(id).addEventListener('input', () => {
+    settings.custom[k] = $(id).value; settings.customSet = true; settings.scheme = 'custom';
+    $('schemeSel').value = 'custom'; showCustom(); saveSettings(); applyTheme();
+  });
+}
+bind('restore', 'restore');
+bind('speed', 'speed', () => { $('speedLabel').textContent = settings.speed + ' ms'; });
+bind('patSel', 'pattern');
+bind('musicSrc', 'musicSrc');
+bind('sens', 'sens');
+bind('breathColor', 'breathColor');
+bind('breathSpeed', 'breathSpeed');
+bind('workMin', 'work');
+bind('brkMin', 'brk');
+bind('pomoRepeat', 'pomoRepeat');
+bind('alarmTime', 'alarmTime', () => { if (alarmOn && settings.alarmTime) { alarmTarget = nextTarget(settings.alarmTime); } });
+bind('alarmText', 'alarmText');
+bind('alarmDaily', 'alarmDaily');
+bind('morseText', 'morseText', updateMorsePreview);
+bind('morseColor', 'morseColor');
+bind('morseRepeat', 'morseRepeat');
+bind('vidIn', 'vid');
+bind('pidIn', 'pid');
+bind('anyDevice', 'anyDevice');
+bind('morseUnit', 'morseUnit', () => { $('morseUnitLabel').textContent = settings.morseUnit + ' ms'; });
+
+syncControls();
+applyTheme();
+if (sysDark && sysDark.addEventListener) sysDark.addEventListener('change', () => { if (settings.mode === 'auto') applyTheme(); });
+
+$('resetSettings').onclick = () => {
+  const keep = settings.lastColor;
+  settings = defaults(); settings.lastColor = keep;
+  saveSettings(); syncControls(); applyTheme(); showCustom();
+  say('Settings reset.');
+};
+
+/* ---- keyboard shortcuts ---- */
+document.addEventListener('keydown', e => {
+  if (e.ctrlKey || e.metaKey || e.altKey || !device) return;
+  const t = e.target, tag = t && t.tagName;
+  if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (t && t.isContentEditable)) return;
+  if (e.key >= '1' && e.key <= '7') {
+    e.preventDefault(); setColor(CODES[Number(e.key) - 1], 'Color: ' + NAMES[Number(e.key) - 1]);
+  } else if (e.key === '0' || e.key === 'Escape') {
+    e.preventDefault(); setColor(OFF, 'Light off');
+  } else if (e.key === ' ') {
+    e.preventDefault();
+    if (document.activeElement && document.activeElement.tagName === 'BUTTON') document.activeElement.blur();
+    toggleMode('disco');
+  }
+});
+document.addEventListener('keyup', e => {
+  const tag = e.target && e.target.tagName;
+  if (e.key === ' ' && tag !== 'INPUT' && tag !== 'TEXTAREA' && tag !== 'SELECT') e.preventDefault();
+});
+
+refreshButtons();
+autoConnect();
+</script>
+</body>
+</html>
